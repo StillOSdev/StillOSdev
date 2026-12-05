@@ -5,8 +5,9 @@ Open to work. `info@stillosdigitalholdings.com`
 
 ---
 
-**Six to look at first**
+**Seven to look at first**
 
+- **[kev-ledger](https://github.com/StillOSdev/kev-ledger)** - every change CISA makes to its Known Exploited Vulnerabilities list, signed and hourly. 115 silent ransomware-flag flips since 2025; median 360 days after listing.
 - **[outage-record](https://github.com/StillOSdev/outage-record)** - what US utility outage maps publish, every 5 minutes (20 tracked, 19 reading). Signed, hash-chained, un-backfillable.
 - **[mcp-surface-clock-dataset](https://github.com/StillOSdev/mcp-surface-clock-dataset)** - 5,604 live MCP endpoints recorded since 2026-09-21. 128,847 surface changes.
 - **[mcp-census-server](https://github.com/StillOSdev/mcp-census-server)** - an MCP server that audits other MCP servers.
