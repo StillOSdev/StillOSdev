@@ -5,6 +5,17 @@ Open to work. `info@stillosdigitalholdings.com`
 
 ---
 
+**Six to look at first**
+
+- **[outage-record](https://github.com/StillOSdev/outage-record)** - what 20 US utilities' outage maps published, every 5 minutes. Signed, hash-chained, un-backfillable.
+- **[mcp-surface-clock-dataset](https://github.com/StillOSdev/mcp-surface-clock-dataset)** - 5,604 live MCP endpoints recorded since 2026-09-21. 128,847 surface changes.
+- **[mcp-census-server](https://github.com/StillOSdev/mcp-census-server)** - an MCP server that audits other MCP servers.
+- **[mcp-security-audit](https://github.com/StillOSdev/mcp-security-audit)** - the same audit as a GitHub Action, live on the Marketplace.
+- **[codeql-mcp-taint-model](https://github.com/StillOSdev/codeql-mcp-taint-model)** - CodeQL does not treat MCP tool arguments as remote flow sources. This pack does.
+- **[ci-oidc-coresidency-poc](https://github.com/StillOSdev/ci-oidc-coresidency-poc)** - a third-party Action with no inputs and no secrets can still mint your repo's OIDC identity. Ships with the negative control.
+
+---
+
 ### I record the things that erase themselves.
 
 Most of what software publishes is live-only. A power outage map. The
@@ -21,16 +32,7 @@ you never have to take my word for any of it.
 
 ---
 
-### Start with one of these
-
-**[outage-record](https://github.com/StillOSdev/outage-record)** — what
-20 US electric utilities' own outage maps published, every 5 minutes.
-If your power was out on a Tuesday, this is the receipt. Hash-chained,
-signed, and the chain refuses to anchor rather than paper over a gap.
-
-**[mcp-surface-clock-dataset](https://github.com/StillOSdev/mcp-surface-clock-dataset)**
-— the same discipline pointed at AI agent infrastructure. 5,604 live MCP
-server endpoints, recorded continuously since 2026-09-21.
+### Why the first two matter
 
 | | |
 |---|---|
