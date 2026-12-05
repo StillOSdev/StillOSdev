@@ -7,7 +7,7 @@ Open to work. `info@stillosdigitalholdings.com`
 
 **Six to look at first**
 
-- **[outage-record](https://github.com/StillOSdev/outage-record)** - what 20 US utilities' outage maps published, every 5 minutes. Signed, hash-chained, un-backfillable.
+- **[outage-record](https://github.com/StillOSdev/outage-record)** - what US utility outage maps publish, every 5 minutes (20 tracked, 19 reading). Signed, hash-chained, un-backfillable.
 - **[mcp-surface-clock-dataset](https://github.com/StillOSdev/mcp-surface-clock-dataset)** - 5,604 live MCP endpoints recorded since 2026-09-21. 128,847 surface changes.
 - **[mcp-census-server](https://github.com/StillOSdev/mcp-census-server)** - an MCP server that audits other MCP servers.
 - **[mcp-security-audit](https://github.com/StillOSdev/mcp-security-audit)** - the same audit as a GitHub Action, live on the Marketplace.
