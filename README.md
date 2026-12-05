@@ -34,20 +34,33 @@ passes, whichever is first. That condition is recorded, not improvised.
 ## A dataset that cannot be backfilled
 
 I have been recording the live tool surface of public MCP servers since
-**2026-09-21**:
+**2026-09-21**. It is published, with a verifier:
+[`mcp-surface-clock-dataset`](https://github.com/StillOSdev/mcp-surface-clock-dataset).
 
 | | |
 | --- | --- |
-| distinct servers observed | **5,605** |
-| surface-change events | **129,098** |
+| distinct server endpoints | **5,604** |
+| surface-change events | **128,847** |
 | tool *description* changes | 104,922 |
 | tool-surface changes | 14,182 |
 | parameter changes | 9,743 |
+| changes with no version change | **121,190** |
 
 A tool description is not documentation. It is instruction text the model
-reads and acts on. 104,922 silent description changes across 5,605 servers
-is a mutating instruction channel that no registry snapshot can reconstruct
-after the fact — you either recorded it on the day, or that day is gone.
+reads and acts on, arriving from a third party at call time. 104,922
+description changes across 5,604 endpoints is a mutating instruction
+channel — and 121,190 of all 128,847 events carried no version change at
+all, so a consumer pinning a version never saw them.
+
+No registry snapshot can reconstruct this after the fact. A tool list is
+served live, with no version history, so the previous text is gone the
+moment it changes. You either recorded it on the day or that day does not
+exist.
+
+Every figure above is recomputed from the committed bytes by a
+standard-library verifier in that repo, on three Node majors, weekly. The
+CI also requires that a one-byte-modified artifact be rejected and that an
+empty one exit `NO_INPUT` rather than report zero events.
 
 ## Selected work
 
