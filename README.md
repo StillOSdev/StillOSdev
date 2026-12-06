@@ -1,11 +1,31 @@
 ## Marcus Still
 
-**Security and agent-infrastructure engineer. Phoenix, AZ.**
+**Security and public-records data engineer. Phoenix, AZ.**
 Open to work. `info@stillosdigitalholdings.com`
+
+I record the things that erase themselves, and I join the federal
+datasets that are each published on purpose and never read against each
+other. Every figure on every repo here is recomputed from committed
+bytes by a verifier that exits non-zero if the README is wrong.
 
 ---
 
-**Eight to look at first**
+**Federal public records - four joins nobody else publishes**
+
+- **[federal-exclusion-awards](https://github.com/StillOSdev/federal-exclusion-awards)** - 15 firms the government had actively excluded from federal contracting kept $409,138 of new orders, and 15 more took $11,488,601 added to contracts they already held. DLA debarred Jaynoon Logistics and ordered from it the next day, then reversed 16 of the 19 orders in one afternoon 92 days later. SAM.gov x FPDS-NG, identifier-exact, 132,859 contract actions.
+- **[interstate-after-out-of-service](https://github.com/StillOSdev/interstate-after-out-of-service)** - 533 motor carriers under a live federal out-of-service order were recorded by federal inspectors operating interstate anyway. 86 of them hold active for-hire authority with no insurance filing in either FMCSA file, ever.
+- **[failing-assisted-housing](https://github.com/StillOSdev/failing-assisted-housing)** - 30,085 children live in 779 federally assisted properties HUD's own inspection scored as failing, with the subsidy still flowing to all 779.
+- **[federal-exposure-record](https://github.com/StillOSdev/federal-exposure-record)** - all three behind one search box: type a UEI, a USDOT number or a HUD property id. Plus a daily hash-chained roster clock, because the agencies publish current state and not history, so a row leaving a federal list otherwise leaves no trace.
+
+Each ships a `CONTROLS.md` naming the versions that were **wrong**,
+because the controls are the work. A read ceiling of 300 contract
+actions per firm censored the largest holders specifically - a firm
+pages out *because* it has a lot of federal business - and raising it
+doubled the headline. That is in the repo, not hidden.
+
+---
+
+**Agent and MCP infrastructure - eight to look at first**
 
 - **[kev-ledger](https://github.com/StillOSdev/kev-ledger)** - every change CISA makes to its Known Exploited Vulnerabilities list, signed and hourly. 115 silent ransomware-flag flips since 2025; median 360 days after listing.
 - **[ics-ledger](https://github.com/StillOSdev/ics-ledger)** - every CISA industrial control system advisory and every revision since 2025, signed and hourly: what changed, when, and which carry actively exploited bugs (energy, water).
@@ -107,9 +127,16 @@ Model Context Protocol SDK.
 
 ### What I want next
 
-Agent and MCP infrastructure, tool-surface security, detection
-engineering — anywhere **"we don't actually know what changed"** is the
+Two kinds of work, same method.
+
+**Agent and MCP infrastructure** — tool-surface security, detection
+engineering, anywhere **"we don't actually know what changed"** is the
 problem you keep hitting.
+
+**Public-records investigation and data engineering** — for newsrooms,
+plaintiff-side firms, regulators and compliance teams. If the answer
+lives in two federal files that nobody reads against each other, that
+is the job.
 
 If that is your problem, open an issue on any repo here or email
 **info@stillosdigitalholdings.com**. I answer.
